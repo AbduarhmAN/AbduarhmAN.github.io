@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 385" font-family="Arial,sans-serif" fill="#212532">
+  <defs>
+    <linearGradient id="field" x2="1" y2="1"><stop stop-color="#e3dcff"/><stop offset="1" stop-color="#ad97ea"/></linearGradient>
+    <filter id="shade" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dy="15" dx="0" stdDeviation="16" flood-color="#10244f" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="600" height="385" fill="url(#field)"/>
+  <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#7762bf" opacity=".45"/></pattern></defs>
+  <rect width="600" height="385" fill="url(#dots)"/>
+  <path d="M-10 114H140C212 114 155 194 238 194H371C432 194 388 100 466 100H610M370 194C428 194 391 290 470 290H610" stroke="#7060ab" stroke-width="4" fill="none"/>
+  <g fill="white" filter="url(#shade)">
+    <rect x="45" y="62" width="105" height="105" rx="26"/>
+    <rect x="446" y="51" width="99" height="99" rx="24"/>
+    <rect x="446" y="240" width="99" height="99" rx="24"/>
+    <rect x="219" y="112" width="162" height="162" rx="39" fill="#342c51"/>
+  </g>
+  <g stroke="#6552af" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 91h43q6 0 6 6v28q0 6-6 6H98l-15 13v-13h-7q-6 0-6-6V97q0-6 6-6Z"/>
+    <path d="M84 106h27m-27 12h13M474 100l15 15 27-30"/>
+    <ellipse cx="496" cy="274" rx="22" ry="9"/><path d="M474 274v31a22 9 0 0 0 44 0v-31m0 15a22 9 0 0 1-44 0"/>
+  </g>
+  <path d="M294 142Q298 190 343 195Q298 201 294 245Q287 201 245 195Q287 190 294 142M339 136Q340 156 359 158Q340 160 339 180Q336 160 318 158Q336 156 339 136" fill="#ede7ff"/>
+</svg>

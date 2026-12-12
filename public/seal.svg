@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="59" fill="#ffc357"/>
+  <defs><path id="rim" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs>
+  <text font-family="Arial,sans-serif" font-size="10.6" font-weight="700" letter-spacing="1.5" fill="#191b20"><textPath href="#rim" textLength="267">SOFTWARE • AI • AUTOMATION • </textPath></text>
+  <path d="M60 31v58M31 60h58M39.5 39.5l41 41m0-41-41 41" stroke="#191b20" stroke-width="8" transform="rotate(12 60 60)"/>
+</svg>

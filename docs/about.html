@@ -1,319 +1,117 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Abdelrahman Maghrbi Mohamed | ATMATA &amp; Nexill</title>
+    <meta name="description" content="Meet Abdelrahman Maghrbi Mohamed, the software engineer behind ATMATA and Nexill. Learn how sales and product engineering shape his work.">
+    <link rel="canonical" href="https://abduarhman.github.io/about.html">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="About Abdelrahman Maghrbi Mohamed | ATMATA &amp; Nexill">
+    <meta property="og:description" content="Meet Abdelrahman Maghrbi Mohamed, the software engineer behind ATMATA and Nexill. Learn how sales and product engineering shape his work.">
+    <meta property="og:url" content="https://abduarhman.github.io/about.html">
+    <meta property="og:image" content="https://abduarhman.github.io/hero-portrait.webp">
+    <meta property="og:image:alt" content="Abdelrahman Maghrbi Mohamed">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="About Abdelrahman Maghrbi Mohamed | ATMATA &amp; Nexill">
+    <meta name="twitter:description" content="Meet Abdelrahman Maghrbi Mohamed, the software engineer behind ATMATA and Nexill. Learn how sales and product engineering shape his work.">
+    <meta name="twitter:image" content="https://abduarhman.github.io/hero-portrait.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="portfolio.css">
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About | Abdelrahman Maghrbi</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-    rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #f8f9fb;
-      --bg2: #eef2f6;
-      --text: #1c2431;
-      --muted: rgba(28, 35, 49, 0.72);
-      --muted2: rgba(28, 35, 49, 0.58);
-      --stroke: rgba(28, 35, 49, 0.12);
-      --surface: #f3f7fc;
-      --surface2: #edf3fb;
-      --accent: #2f6bff;
-      --accent2: #0faf9a;
-      --max: 1280px;
-    }
+    <script src="themeSVG.js"></script>
+    <script src="site.js"></script>
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
-    body {
-      min-height: 100%;
-    }
-
-    body {
-      margin: 0;
-      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-      color: var(--text);
-      background: radial-gradient(1200px 700px at 70% -10%, rgba(47, 107, 255, 0.22), transparent 55%),
-        radial-gradient(900px 600px at 15% 20%, rgba(15, 175, 154, 0.14), transparent 55%),
-        linear-gradient(180deg, var(--bg), var(--bg2));
-      overflow-x: hidden;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    .wrap {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 0 18px;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: rgba(248, 249, 251, 0.86);
-      border-bottom: 1px solid var(--stroke);
-    }
-
-    .topbar {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 14px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .brand-dot {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--accent2), #2f6bff);
-      box-shadow: 0 10px 30px rgba(47, 107, 255, 0.24);
-      flex: 0 0 auto;
-    }
-
-    .brand-name {
-      font-weight: 800;
-      font-size: 14px;
-    }
-
-    .brand-sub {
-      font-size: 12px;
-      color: var(--muted2);
-    }
-
-    .nav {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .nav a {
-      text-decoration: none;
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .nav a:hover {
-      color: var(--text);
-    }
-
-    .section {
-      padding: 56px 0;
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 20px;
-      align-items: center;
-    }
-
-    .kicker {
-      margin: 0;
-      font-size: 12px;
-      color: var(--muted2);
-      text-transform: uppercase;
-      letter-spacing: .1em;
-      font-weight: 800;
-    }
-
-    h1 {
-      margin: 10px 0 10px;
-      font-size: 46px;
-      line-height: 1.05;
-      font-weight: 900;
-    }
-
-    .lead {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.7;
-      font-size: 16px;
-      max-width: 60ch;
-    }
-
-    .hero-media {
-      border: 1px solid var(--stroke);
-      border-radius: 20px;
-      min-height: 360px;
-      overflow: hidden;
-      background: linear-gradient(180deg, var(--surface), var(--surface2));
-      position: relative;
-    }
-
-    .hero-media::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(100deg, rgba(248, 249, 251, .45) 0%, rgba(248, 249, 251, .05) 60%);
-      z-index: 2;
-    }
-
-    .hero-media__img {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(120deg, rgba(0, 0, 0, .08), rgba(0, 0, 0, .22)), url('hero-portrait.webp');
-      background-size: cover;
-      background-position: 50% 22%;
-      z-index: 1;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .card {
-      border: 1px solid var(--stroke);
-      border-radius: 14px;
-      background: linear-gradient(180deg, var(--surface), var(--surface2));
-      padding: 16px;
-    }
-
-    .card h3 {
-      margin: 0;
-      font-size: 16px;
-      font-weight: 800;
-    }
-
-    .card p {
-      margin: 8px 0 0;
-      color: var(--muted);
-      line-height: 1.65;
-      font-size: 14px;
-    }
-
-    .cta {
-      margin-top: 18px;
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      appearance: none;
-      border: 1px solid var(--stroke);
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.78);
-      color: var(--text);
-      font-weight: 700;
-      font-size: 14px;
-      padding: 11px 14px;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-    }
-
-    .btn:hover {
-      background: rgba(255, 255, 255, 0.94);
-    }
-
-    .btn-primary {
-      border: none;
-      color: #f7faff;
-      background: linear-gradient(135deg, var(--accent), var(--accent2));
-      box-shadow: 0 12px 28px rgba(47, 107, 255, 0.2);
-    }
-
-    .btn-primary:hover {
-      color: #f7faff;
-      background: linear-gradient(135deg, var(--accent), var(--accent2));
-    }
-
-    footer {
-      padding: 28px 0;
-      border-top: 1px solid var(--stroke);
-      color: var(--muted2);
-      font-size: 12px;
-    }
-
-    @media (max-width: 980px) {
-      .hero {
-        grid-template-columns: 1fr;
-      }
-
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      h1 {
-        font-size: 38px;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .nav {
-        display: none;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <header>
-    <div class="topbar">
-      <div class="brand">
-        <div class="brand-dot" aria-hidden="true"></div>
-        <div>
-          <div class="brand-name">Abdelrahman Maghrbi</div>
-          <div class="brand-sub">Software Engineer</div>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header id="topbar">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Abdelrahman Maghrbi Mohamed home">
+          <svg viewBox="0 0 52 38" aria-hidden="true">
+            <path d="M1 33 14 5h6l10 28h-8l-6-18-7 18Zm23-28h7l6 13 6-13h7v28h-7V19l-6 12-6-12v9Z" fill="currentColor"/>
+            <circle cx="15.4" cy="29.7" r="3.5" fill="#efaa35"/>
+          </svg>
+          <span>Abdelrahman Maghrbi</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="resume.html">Resume</a>
+        </nav>
+        <div class="tools">
+          <button id="themeToggle" class="theme-switch" aria-label="Toggle theme"></button>
+          <a class="btn" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
         </div>
       </div>
-      <nav class="nav" aria-label="Main links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="resume.html">Resume</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="section">
-      <div class="wrap hero">
+    </header>
+    <main id="main">
+      <section class="wrap page">
+        <p class="eyebrow">About me</p>
+        <h1>Abdelrahman Maghrbi Mohamed</h1>
+        <p>Software Engineer &amp; Tech Entrepreneur | Building AI, Software and Automation Solutions for Businesses</p>
+      </section>
+      <section class="wrap block split bio">
+        <img src="hero-portrait.webp" alt="Abdelrahman Maghrbi Mohamed">
+        <div class="copy">
+          <h2>From a customer conversation to working software</h2>
+          <p>I’m based in Giza, Egypt. I founded two independent technology brands, ATMATA and Nexill. I start by asking the people doing the work what slows them down. Can a cashier keep selling when the internet drops? How does a team check hundreds of accounts before the end of the day?</p>
+          <p>I learned to ask better questions on the phone. At Proper Business Solutions and DMS, I spoke with potential property sellers in the US real estate market. Listening for what mattered to each person shaped how I gather requirements and explain technical choices today.</p>
+          <p>In 2025, I co-founded Work Done with another developer. We worked on web, mobile and desktop applications. The agency has since closed. Today I work directly with business owners and collaborate with founders and software agencies.</p>
+          <div class="actions"><a class="btn primary" href="resume.html">View résumé</a><a class="btn" href="#contact">Discuss a project</a></div>
+        </div>
+      </section>
+      <section class="wrap block split">
+        <h2>What I’m building</h2>
         <div>
-          <p class="kicker">About</p>
-          <h1>I build software that businesses can actually rely on.</h1>
-          <p class="lead">
-            No fluff, no over-engineering. I am a Software Engineer focused on delivering practical architecture, stable
-            workflows, and clear communication. From desktop systems to web platforms, I build maintainable solutions
-            that solve real day-to-day operational problems.
-          </p>
-          <div class="cta">
-            <a class="btn btn-primary" href="projects.html">See projects</a>
-            <a class="btn" href="resume.html">View resume</a>
+          <article class="record">
+            <div class="meta">Founder &amp; CEO</div>
+            <h3>ATMATA</h3>
+            <p>At ATMATA, I build business software and automate repetitive operations. <a href="projects.html#zain">Zain Checker</a> helps collections teams verify payments. I’m also testing <a href="projects.html#support">AI customer service workflows</a> that connect messages to business systems.</p>
+            <p><a href="https://www.facebook.com/profile.php?id=61595285064032">ATMATA on Facebook ↗</a></p>
+          </article>
+          <article class="record">
+            <div class="meta">Founder &amp; Lead Software Engineer</div>
+            <h3>Nexill</h3>
+            <p>I first thought about an offline checkout around 2021–2022. I began implementing it in 2026 and released <a href="projects.html#nexill">Nexill Retail Store POS</a> that February. As solo founder, I handle everything from database design and licensing to distribution and product analytics.</p>
+          </article>
+        </div>
+      </section>
+      <section class="wrap block split">
+        <h2>Working together</h2>
+        <div class="copy">
+          <p>I work in Arabic and English. I welcome projects in Egypt, Sudan, Saudi Arabia, the wider Gulf, across Africa and internationally.</p>
+          <p>If you’re looking for an engineering partner, <a href="#contact">send me a short description of your workflow</a>, the systems involved and the outcome you need.</p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap block split">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s talk.</h2>
+        </div>
+        <div>
+          <p>Planning a product, automating a workflow or looking for an engineering partner? Tell me what your team needs to do and where you’re getting stuck.</p>
+          <a class="email" href="mailto:abdu.maghrbi@gmail.com">abdu.maghrbi@gmail.com</a>
+          <div class="actions">
+            <a class="btn primary" href="mailto:abdu.maghrbi@gmail.com">Email me <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
+            <button class="btn" data-copy hidden aria-live="polite">Copy email</button>
           </div>
         </div>
-        <div class="hero-media" aria-label="Profile image">
-          <div class="hero-media__img" aria-hidden="true"></div>
+      </div>
+      <div class="wrap foot">
+        <span>© 2026 Abdelrahman Maghrbi Mohamed</span>
+        <div class="actions">
+          <a href="https://github.com/AbduarhmAN">GitHub</a>
+          <a href="https://www.linkedin.com/in/abdelrahman-maghrbi/">LinkedIn</a>
+          <a href="#main">Back to top ↑</a>
         </div>
       </div>
-    </section>
-
-
-  </main>
-
-  <footer>
-    <div class="wrap">About page is now stable and linked to the same visual language as the main portfolio.</div>
-  </footer>
-</body>
-
+    </footer>
+  </body>
 </html>
