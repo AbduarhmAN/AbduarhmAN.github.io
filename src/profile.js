@@ -11,11 +11,11 @@ export const profile = {
 export const projects = [
   {
     id: 'nexill', screenshot: 'nexill-checkout.svg', name: 'Nexill Retail Store POS', label: 'Retail software', status: 'Live',
-    summary: 'An offline Windows checkout that keeps sales, inventory and staff permissions in one place.',
+    summary: 'An offline Windows point-of-sale app for retailers, with 550+ installations across 114 countries and territories.',
   },
   {
     id: 'zain', name: 'Zain Checker', label: 'Collections automation', status: 'Live',
-    summary: 'A Telegram bot that helps collectors spot partial and full repayments and see how much customers still owe.',
+    summary: 'A Telegram bot with 150+ active users that helps debt collectors spot partial and full repayments before follow-up calls.',
   },
   {
     id: 'support', name: 'AI Customer Service Automation', label: 'AI integration', status: 'In testing',

@@ -91,6 +91,16 @@ details p { padding-bottom: 24px; }
 .entry h3 { margin-bottom: 9px; }
 .entry p,.entry a { font-size: 15px; }
 .entry a + a { margin-left: 16px; }
+.reach {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px clamp(12px, 3vw, 38px);
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.reach li { padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.45; text-wrap: balance; }
+.reach strong { display: block; color: var(--ink); font-size: clamp(28px, 2.6vw, 38px); letter-spacing: -.045em; line-height: 1.2; margin-bottom: 4px; }
 .debt-example { background: var(--surface); border-radius: 18px; padding: clamp(14px,2.2vw,32px); }
 .file-row { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 15px; margin: 0 0 24px auto; background: #d9f4e9; color: #154635; width: fit-content; padding: 10px 17px 10px 11px; border-radius: 15px 15px 0 15px; }
 .file-row span { background: #107456; color: white; border-radius: 5px; width: 29px; text-align: center; line-height: 31px; }
