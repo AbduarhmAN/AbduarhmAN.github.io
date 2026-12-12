@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Segoe UI, sans-serif" fill="#1d241e">
+<title>Nexill · Store overview · Illustrative design with sample data</title>
+
+<rect x="0" y="0" width="1000" height="640" rx="0" fill="#f7f8f2" stroke="none"/>
+<rect x="0" y="0" width="1000" height="69" rx="0" fill="white" stroke="none"/>
+<rect x="19" y="15" width="40" height="40" rx="10" fill="#ffda49" stroke="none"/>
+<text x="39" y="44" fill="#1d241e" font-size="25" font-weight="800" text-anchor="middle">N</text>
+<text x="72" y="45" fill="#1d241e" font-size="31" font-weight="750" text-anchor="start">nexill</text>
+<rect x="765" y="15" width="215" height="40" rx="20" fill="#eef7ee" stroke="none"/>
+<rect x="783" y="30" width="10" height="10" rx="5" fill="#107456" stroke="none"/>
+<text x="806" y="41" fill="#107456" font-size="17" font-weight="600" text-anchor="start">Register open</text>
+<rect x="937" y="19" width="32" height="32" rx="16" fill="#d3e9d7" stroke="none"/>
+<text x="953" y="41" fill="#107456" font-size="16" font-weight="700" text-anchor="middle">A</text>
+<rect x="0" y="68" width="1000" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<rect x="0" y="69" width="73" height="571" rx="0" fill="#fff" stroke="none"/>
+<rect x="72" y="69" width="1" height="571" rx="0" fill="#e1e3da" stroke="none"/>
+<path transform="translate(22 97)" d="M2 3H25M2 11H25M2 19H25" fill="none" stroke="#1d241e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="146" width="50" height="50" rx="13" fill="white" stroke="none"/>
+<path transform="translate(22 157)" d="M1 2H5L9 16H23L26 6H7M12 22a1.5 1.5 0 1 1 -3 0a1.5 1.5 0 1 1 3 0M24 22a1.5 1.5 0 1 1 -3 0a1.5 1.5 0 1 1 3 0" fill="none" stroke="#61675d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="210" width="50" height="50" rx="13" fill="white" stroke="none"/>
+<path transform="translate(22 221)" d="M2 8L14 2L26 8L14 14ZM2 8V21L14 27L26 21V8M14 14V27" fill="none" stroke="#61675d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="274" width="50" height="50" rx="13" fill="#ffda49" stroke="none"/>
+<path transform="translate(22 285)" d="M2 2V24H26M8 18V12M15 18V4M22 18V9" fill="none" stroke="#1d241e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(23 584)" d="M13 1a12 12 0 1 1 -.01 0M13 12V19M13 7V8" fill="none" stroke="#61675d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="101" y="121" fill="#1d241e" font-size="32" font-weight="720" text-anchor="start">Store overview</text>
+<rect x="784" y="87" width="188" height="46" rx="10" fill="white" stroke="#e1e3da"/>
+<text x="802" y="117" fill="#1d241e" font-size="18" font-weight="600" text-anchor="start">Last 7 days</text>
+<path transform="translate(933 102)" d="M0 3L7 10L14 3" fill="none" stroke="#1d241e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="101" y="155" width="207" height="124" rx="15" fill="white" stroke="#e1e3da"/>
+<text x="120" y="192" fill="#61675d" font-size="18" font-weight="500" text-anchor="start">Sales</text>
+<text x="120" y="241" fill="#1d241e" font-size="32" font-weight="710" text-anchor="start">$5,840</text>
+<rect x="121" y="266" width="167" height="4" rx="2" fill="#107456" stroke="none"/>
+<rect x="322" y="155" width="207" height="124" rx="15" fill="white" stroke="#e1e3da"/>
+<text x="341" y="192" fill="#61675d" font-size="18" font-weight="500" text-anchor="start">Gross profit</text>
+<text x="341" y="241" fill="#1d241e" font-size="32" font-weight="710" text-anchor="start">$1,752</text>
+<rect x="342" y="266" width="167" height="4" rx="2" fill="#e9ad27" stroke="none"/>
+<rect x="543" y="155" width="207" height="124" rx="15" fill="white" stroke="#e1e3da"/>
+<text x="562" y="192" fill="#61675d" font-size="18" font-weight="500" text-anchor="start">Invoices</text>
+<text x="562" y="241" fill="#1d241e" font-size="32" font-weight="710" text-anchor="start">292</text>
+<rect x="563" y="266" width="167" height="4" rx="2" fill="#4984ae" stroke="none"/>
+<rect x="764" y="155" width="207" height="124" rx="15" fill="white" stroke="#e1e3da"/>
+<text x="783" y="192" fill="#61675d" font-size="18" font-weight="500" text-anchor="start">Average sale</text>
+<text x="783" y="241" fill="#1d241e" font-size="32" font-weight="710" text-anchor="start">$20.00</text>
+<rect x="784" y="266" width="167" height="4" rx="2" fill="#b76756" stroke="none"/>
+<rect x="101" y="303" width="522" height="311" rx="16" fill="white" stroke="#e1e3da"/>
+<text x="125" y="345" fill="#1d241e" font-size="23" font-weight="680" text-anchor="start">Daily sales</text>
+<rect x="645" y="303" width="327" height="311" rx="16" fill="white" stroke="#e1e3da"/>
+<text x="668" y="345" fill="#1d241e" font-size="23" font-weight="680" text-anchor="start">Stock health</text>
+<rect x="187" y="553" width="411" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<text x="170" y="558" fill="#61675d" font-size="15" font-weight="500" text-anchor="end">$0</text>
+<rect x="187" y="499" width="411" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<text x="170" y="504" fill="#61675d" font-size="15" font-weight="500" text-anchor="end">$400</text>
+<rect x="187" y="445" width="411" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<text x="170" y="450" fill="#61675d" font-size="15" font-weight="500" text-anchor="end">$800</text>
+<rect x="187" y="391" width="411" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<text x="170" y="396" fill="#61675d" font-size="15" font-weight="500" text-anchor="end">$1,200</text>
+<rect x="203" y="482.8" width="32" height="70.2" rx="5" fill="#ffda49" stroke="none"/>
+<text x="219" y="584" fill="#61675d" font-size="15" font-weight="550" text-anchor="middle">Mon</text>
+<rect x="261" y="439.6" width="32" height="113.4" rx="5" fill="#ffda49" stroke="none"/>
+<text x="277" y="584" fill="#61675d" font-size="15" font-weight="550" text-anchor="middle">Tue</text>
+<rect x="319" y="466.6" width="32" height="86.4" rx="5" fill="#ffda49" stroke="none"/>
+<text x="335" y="584" fill="#61675d" font-size="15" font-weight="550" text-anchor="middle">Wed</text>
+<rect x="377" y="423.4" width="32" height="129.60000000000002" rx="5" fill="#ffda49" stroke="none"/>
+<text x="393" y="584" fill="#61675d" font-size="15" font-weight="550" text-anchor="middle">Thu</text>
+<rect x="435" y="455.8" width="32" height="97.2" rx="5" fill="#ffda49" stroke="none"/>
+<text x="451" y="584" fill="#61675d" font-size="15" font-weight="550" text-anchor="middle">Fri</text>
+<rect x="493" y="412.6" width="32" height="140.4" rx="5" fill="#ffda49" stroke="none"/>
+<text x="509" y="584" fill="#61675d" font-size="15" font-weight="550" text-anchor="middle">Sat</text>
+<rect x="551" y="401.79999999999995" width="32" height="151.20000000000002" rx="5" fill="#da950a" stroke="none"/>
+<text x="567" y="584" fill="#61675d" font-size="15" font-weight="550" text-anchor="middle">Sun</text>
+<g fill="none" stroke-width="18" transform="rotate(-90 808 446)">
+<circle cx="808" cy="446" r="68" stroke="#efb81f"/>
+<circle cx="808" cy="446" r="68" stroke="#168567" stroke-dasharray="320.44 427.26"/>
+</g>
+<text x="808" y="457" fill="#1d241e" font-size="31" font-weight="720" text-anchor="middle">75%</text>
+<rect x="671" y="543" width="13" height="13" rx="7" fill="#107456" stroke="none"/>
+<text x="697" y="555" fill="#1d241e" font-size="18" font-weight="500" text-anchor="start">Healthy</text>
+<text x="942" y="555" fill="#1d241e" font-size="19" font-weight="650" text-anchor="end">3</text>
+<rect x="671" y="575" width="13" height="13" rx="7" fill="#efb81f" stroke="none"/>
+<text x="697" y="587" fill="#1d241e" font-size="18" font-weight="500" text-anchor="start">Low stock</text>
+<text x="942" y="587" fill="#1d241e" font-size="19" font-weight="650" text-anchor="end">1</text>
+</svg>

@@ -43,9 +43,9 @@ function Work() {
         <a className="inline" href="projects.html">All projects <Icon name="right" /></a>
       </div>
       <div className="cards">
-        {projects.map(({ id, name, label, status, summary }) => (
+        {projects.map(({ id, name, label, status, summary, screenshot }) => (
           <a className="work" key={id} href={`projects.html#${id}`}>
-            <img src={`${id}.svg`} alt="" width="600" height="385" />
+            <img className={screenshot ? "product-shot" : undefined} src={screenshot || `${id}.svg`} alt="" width="600" height="385" />
             <div className="meta">{label} · {status}</div>
             <h3>{name} <Icon name="arrow" /></h3>
             <p>{summary}</p>

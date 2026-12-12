@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Segoe UI, sans-serif" fill="#1d241e">
+<title>Nexill · Retail catalog · Illustrative design with sample data</title>
+<defs>
+<linearGradient id="glass">
+<stop stop-color="#eb9231"/>
+<stop offset=".33" stop-color="#ffc75c"/>
+<stop offset="1" stop-color="#eb7812"/>
+</linearGradient>
+<linearGradient id="pack">
+<stop stop-color="#32372a"/>
+<stop offset=".6" stop-color="#596048"/>
+<stop offset="1" stop-color="#272c23"/>
+</linearGradient>
+<g id="coffee" transform="rotate(-9)">
+<ellipse cy="43" rx="39" ry="5" fill="#473020" opacity=".16"/>
+<path d="M-26 -46H26L33 42H-33Z" fill="url(#pack)"/>
+<path d="M-26 -39H26M-31 35H30" stroke="#9c997d" stroke-width="2"/>
+<path d="M-21 -24H21V25H-21Z" fill="#ffe6a8"/>
+<circle cy="-5" r="11" fill="#9b542e"/>
+<path d="M-7 1Q-2 -6 6 -10M-15 13H15M-10 18H10" fill="none" stroke="#442d1d" stroke-width="3"/>
+</g>
+<g id="milk" transform="rotate(7)">
+<ellipse cy="43" rx="33" ry="5" fill="#21395b" opacity=".16"/>
+<path d="M-27 -23L-15 -42H18L28 -23V41H-27Z" fill="#fffdf8"/>
+<path d="M-15 -42H17L28 -23H-27Z" fill="#a4cdea"/>
+<path d="M-15 -46H18V-41H-15Z M-27 6Q-6 19 11 3V41H-27Z" fill="#3576bd"/>
+<path d="M11 -23L17 -42L28 -23V41H11Z" fill="#5796c8"/>
+<circle cx="-8" cy="-4" r="9" fill="#fbc549"/>
+<path d="M-20 23H4M-17 29H1" stroke="white" stroke-width="3"/>
+</g>
+<g id="orange" transform="rotate(-8)">
+<ellipse cy="44" rx="28" ry="4" fill="#783314" opacity=".14"/>
+<path d="M-11 -39H11V-25Q23 -17 23 -9V36Q23 44 15 44H-15Q-23 44 -23 36V-9Q-23 -17 -11 -25Z" fill="url(#glass)"/>
+<rect x="-13" y="-46" width="26" height="11" rx="3" fill="#256243"/>
+<rect x="-23" y="-7" width="46" height="36" rx="2" fill="#fffae6"/>
+<circle cy="13" r="11" fill="#f38016"/>
+<path d="M0 4Q2 -6 14 -4Q10 4 0 4" fill="#488553"/>
+</g>
+<g id="berry" transform="rotate(10)">
+<ellipse cy="42" rx="35" ry="6" fill="#782d45" opacity=".12"/>
+<rect x="-27" y="-41" width="54" height="84" rx="11" fill="#c5414d"/>
+<rect x="-24" y="-45" width="48" height="6" rx="3" fill="#b0a7a0"/>
+<path d="M-27 -17Q-4 10 27 -21V16Q4 36 -27 10Z" fill="#ffd8cd"/>
+<path d="M-19 -32V-20M-19 27V33" stroke="#ea9290" stroke-width="4"/>
+<circle cx="-4" cy="5" r="8" fill="#902437"/>
+<circle cx="7" cy="2" r="7" fill="#ae2539"/>
+<path d="M-4 -1L0 -13L7 -3" stroke="#25553f" stroke-width="2" fill="none"/>
+</g>
+</defs>
+<rect x="0" y="0" width="1000" height="640" rx="0" fill="#f7f8f2" stroke="none"/>
+<rect x="0" y="0" width="1000" height="69" rx="0" fill="white" stroke="none"/>
+<rect x="19" y="15" width="40" height="40" rx="10" fill="#ffda49" stroke="none"/>
+<text x="39" y="44" fill="#1d241e" font-size="25" font-weight="800" text-anchor="middle">N</text>
+<text x="72" y="45" fill="#1d241e" font-size="31" font-weight="750" text-anchor="start">nexill</text>
+<rect x="765" y="15" width="215" height="40" rx="20" fill="#eef7ee" stroke="none"/>
+<rect x="783" y="30" width="10" height="10" rx="5" fill="#107456" stroke="none"/>
+<text x="806" y="41" fill="#107456" font-size="17" font-weight="600" text-anchor="start">Register open</text>
+<rect x="937" y="19" width="32" height="32" rx="16" fill="#d3e9d7" stroke="none"/>
+<text x="953" y="41" fill="#107456" font-size="16" font-weight="700" text-anchor="middle">A</text>
+<rect x="0" y="68" width="1000" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<rect x="0" y="69" width="73" height="571" rx="0" fill="#fff" stroke="none"/>
+<rect x="72" y="69" width="1" height="571" rx="0" fill="#e1e3da" stroke="none"/>
+<path transform="translate(22 97)" d="M2 3H25M2 11H25M2 19H25" fill="none" stroke="#1d241e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="146" width="50" height="50" rx="13" fill="white" stroke="none"/>
+<path transform="translate(22 157)" d="M1 2H5L9 16H23L26 6H7M12 22a1.5 1.5 0 1 1 -3 0a1.5 1.5 0 1 1 3 0M24 22a1.5 1.5 0 1 1 -3 0a1.5 1.5 0 1 1 3 0" fill="none" stroke="#61675d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="210" width="50" height="50" rx="13" fill="#ffda49" stroke="none"/>
+<path transform="translate(22 221)" d="M2 8L14 2L26 8L14 14ZM2 8V21L14 27L26 21V8M14 14V27" fill="none" stroke="#1d241e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="274" width="50" height="50" rx="13" fill="white" stroke="none"/>
+<path transform="translate(22 285)" d="M2 2V24H26M8 18V12M15 18V4M22 18V9" fill="none" stroke="#61675d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(23 584)" d="M13 1a12 12 0 1 1 -.01 0M13 12V19M13 7V8" fill="none" stroke="#61675d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="101" y="121" fill="#1d241e" font-size="32" font-weight="720" text-anchor="start">Retail catalog</text>
+<rect x="796" y="87" width="176" height="46" rx="10" fill="#ffda49" stroke="none"/>
+<text x="884" y="116" fill="#1d241e" font-size="18" font-weight="650" text-anchor="middle">+  Add product</text>
+<rect x="101" y="153" width="871" height="54" rx="11" fill="#fff0bf" stroke="none"/>
+<text x="122" y="187" fill="#73510b" font-size="18" font-weight="600" text-anchor="start">1 product is below its stock threshold.</text>
+<rect x="101" y="228" width="871" height="381" rx="15" fill="white" stroke="#e1e3da"/>
+<text x="126" y="265" fill="#61675d" font-size="17" font-weight="600" text-anchor="start">Product</text>
+<text x="391" y="265" fill="#61675d" font-size="17" font-weight="600" text-anchor="start">Price</text>
+<text x="522" y="265" fill="#61675d" font-size="17" font-weight="600" text-anchor="start">In store</text>
+<text x="644" y="265" fill="#61675d" font-size="17" font-weight="600" text-anchor="start">Warehouse</text>
+<text x="819" y="265" fill="#61675d" font-size="17" font-weight="600" text-anchor="start">Status</text>
+<rect x="124" y="284" width="824" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<rect x="125" y="294" width="60" height="60" rx="10" fill="#eee8d7" stroke="none"/>
+<use href="#coffee" transform="translate(155 324) scale(0.5)"/>
+<text x="201" y="331" fill="#1d241e" font-size="19" font-weight="650" text-anchor="start">House blend</text>
+<text x="391" y="331" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">$12.00</text>
+<text x="522" y="331" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">24</text>
+<text x="644" y="331" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">60</text>
+<rect x="808" y="305" width="132" height="38" rx="19" fill="#dcf4e9" stroke="none"/>
+<text x="874" y="330" fill="#107456" font-size="17" font-weight="600" text-anchor="middle">Healthy</text>
+<rect x="124" y="364" width="824" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<rect x="125" y="374" width="60" height="60" rx="10" fill="#e1eff7" stroke="none"/>
+<use href="#milk" transform="translate(155 404) scale(0.5)"/>
+<text x="201" y="411" fill="#1d241e" font-size="19" font-weight="650" text-anchor="start">Whole milk</text>
+<text x="391" y="411" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">$3.50</text>
+<text x="522" y="411" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">3</text>
+<text x="644" y="411" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">8</text>
+<rect x="808" y="385" width="132" height="38" rx="19" fill="#fff0bf" stroke="none"/>
+<text x="874" y="410" fill="#785000" font-size="17" font-weight="600" text-anchor="middle">Low stock</text>
+<rect x="124" y="444" width="824" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<rect x="125" y="454" width="60" height="60" rx="10" fill="#fff1d4" stroke="none"/>
+<use href="#orange" transform="translate(155 484) scale(0.5)"/>
+<text x="201" y="491" fill="#1d241e" font-size="19" font-weight="650" text-anchor="start">Orange juice</text>
+<text x="391" y="491" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">$4.00</text>
+<text x="522" y="491" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">16</text>
+<text x="644" y="491" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">48</text>
+<rect x="808" y="465" width="132" height="38" rx="19" fill="#dcf4e9" stroke="none"/>
+<text x="874" y="490" fill="#107456" font-size="17" font-weight="600" text-anchor="middle">Healthy</text>
+<rect x="124" y="524" width="824" height="1" rx="0" fill="#e1e3da" stroke="none"/>
+<rect x="125" y="534" width="60" height="60" rx="10" fill="#fbe4e2" stroke="none"/>
+<use href="#berry" transform="translate(155 564) scale(0.5)"/>
+<text x="201" y="571" fill="#1d241e" font-size="19" font-weight="650" text-anchor="start">Berry soda</text>
+<text x="391" y="571" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">$2.50</text>
+<text x="522" y="571" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">28</text>
+<text x="644" y="571" fill="#1d241e" font-size="18" font-weight="550" text-anchor="start">24</text>
+<rect x="808" y="545" width="132" height="38" rx="19" fill="#dcf4e9" stroke="none"/>
+<text x="874" y="570" fill="#107456" font-size="17" font-weight="600" text-anchor="middle">Healthy</text>
+</svg>

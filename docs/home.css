@@ -62,6 +62,7 @@
 .heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 30px; }
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px,2.3vw,35px); }
 .work img { width: 100%; height: auto; border-radius: 18px; transition: transform .32s; }
+.work .product-shot { aspect-ratio: 600 / 385; object-fit: contain; padding: 3%; background: linear-gradient(130deg,#ffecb1,#edb441); }
 .work:hover img { transform: translateY(-5px); }
 .work h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
 .work h3 .icon { transition: transform .25s; }

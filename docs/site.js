@@ -45,15 +45,4 @@ document.addEventListener('DOMContentLoaded', () => {
     })
   }
   document.querySelector('[data-print]')?.addEventListener('click', () => window.print())
-
-  const preview = document.querySelector('.preview')
-  if (preview) {
-    const mockup = preview.querySelector('.flagship-hero')
-    const fit = () => {
-      if (preview.open) mockup.style.zoom = Math.min(1, preview.clientWidth / 1218)
-    }
-    preview.addEventListener('toggle', fit)
-    window.addEventListener('resize', fit, { passive: true })
-    fit()
-  }
 })

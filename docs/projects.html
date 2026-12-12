@@ -53,7 +53,7 @@
       <section class="wrap page">
         <p class="eyebrow">Projects</p>
         <h1>Selected work</h1>
-        <p>Three problems I’ve worked on, from keeping a shop running offline to helping a collections team identify unpaid debts.</p>
+        <p>Three problems I’ve worked on, from keeping a shop running offline to helping a collections team spot partial and full repayments.</p>
         <div class="actions">
           <a class="btn" href="#nexill">Nexill POS</a>
           <a class="btn" href="#zain">Zain Checker</a>
@@ -61,9 +61,36 @@
         </div>
       </section>
       <article class="wrap block" id="nexill">
-        <div class="story">
+        <div class="story showcase">
+          <header class="project-title">
+            <div class="meta">Nexill · Windows · Live</div>
+            <h2>Nexill Retail Store POS</h2>
+          </header>
           <div>
-            <img src="nexill.svg" width="600" height="385" style="height:auto" alt="Illustration of a Nexill checkout with stock lookup">
+            <figure class="product-design">
+              <fieldset class="screens">
+                <legend class="sr">Nexill interface concepts</legend>
+                <input class="sr" type="radio" name="screen" id="screen-checkout" checked>
+                <label for="screen-checkout">Checkout</label>
+                <a href="nexill-checkout.svg" target="_blank" rel="noopener">
+                  <img src="nexill-checkout.svg" width="1000" height="640" alt="Product selection and a four-item sale with a cash total of $23.00.">
+                  <span>Enlarge checkout design ↗</span>
+                </a>
+                <input class="sr" type="radio" name="screen" id="screen-overview">
+                <label for="screen-overview">Overview</label>
+                <a href="nexill-overview.svg" target="_blank" rel="noopener">
+                  <img src="nexill-overview.svg" width="1000" height="640" alt="Seven days of sales alongside a breakdown of store stock levels.">
+                  <span>Enlarge overview design ↗</span>
+                </a>
+                <input class="sr" type="radio" name="screen" id="screen-inventory">
+                <label for="screen-inventory">Catalog</label>
+                <a href="nexill-inventory.svg" target="_blank" rel="noopener">
+                  <img src="nexill-inventory.svg" width="1000" height="640" alt="Retail catalog with prices, shelf quantities, warehouse stock and a low-stock alert.">
+                  <span>Enlarge catalog design ↗</span>
+                </a>
+              </fieldset>
+              <figcaption>Interface concepts based on Nexill, shown with sample products and figures.</figcaption>
+            </figure>
             <div class="actions">
               <a class="btn primary" href="https://www.nexillretail.store/">Product site ↗</a>
               <a class="btn" href="https://apps.microsoft.com/detail/9N08PXRHS17V">Microsoft Store ↗</a>
@@ -71,10 +98,8 @@
             </div>
           </div>
           <div>
-            <div class="meta">Nexill · Windows · Live</div>
-            <h2>Nexill Retail Store POS</h2>
             <p>A shop still needs to sell when its internet connection fails. I built an offline Windows app that lets staff scan items, look up products, calculate taxes and print receipts at the counter.</p>
-            <p id="modules"><span id="design">The store management console</span> brings inventory, employee permissions, sales reports, transaction history and returns together. Stores can keep using a standalone card terminal. Electronic payment processing is separate from the app.</p>
+            <p id="modules"><span id="design">Store managers</span> can track sales against targets, spot low stock and group products by how much they sell and how steady demand is. Stores handle card payments separately on a standalone terminal.</p>
             <h3>My role</h3>
             <p>I designed and developed the C# and .NET application, its SQL database and its licensing system. I released version 1.0.0 on February 24, 2026 and continue to manage distribution, telemetry and updates.</p>
             <h3 id="performance">December 2026 product analytics</h3>
@@ -82,228 +107,40 @@
             <p>These figures measure installations and usage. They do not establish paying customer counts.</p>
           </div>
         </div>
-        <details class="preview">
-          <summary>See a sample checkout</summary>
-          <div class="flagship-hero">
-            <div class="flagship-hero__shell" aria-label="Illustrative checkout with sample items">
-              <div class="flagship-hero__chrome">
-                <div class="flagship-hero__brand">
-                  <div class="flagship-hero__mark" aria-hidden="true">N</div>
-                  <div class="flagship-hero__brand-copy">
-                    <div class="flagship-hero__title">Retail Store</div>
-                    <div class="flagship-hero__subtitle">Fast checkout and daily store control</div>
-                  </div>
-                </div>
-                <div class="flagship-hero__user">
-                  <div class="flagship-hero__avatar" aria-hidden="true">A</div>
-                  <span>Administrator</span>
-                  <div class="flagship-hero__window-dots" aria-hidden="true">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="flagship-hero__workspace">
-                <div class="sale-panel hero-panel">
-                  <div class="sale-panel__head">
-                    <div class="sale-panel__title">
-                      <span class="sale-panel__icon" aria-hidden="true"></span>
-                      <span>Current Sale</span>
-                    </div>
-                    <div class="sale-panel__toolbar">
-                      <span class="mini-pill">5 ITEMS</span>
-                      <span class="mini-pill mini-pill--ghost">Discount</span>
-                      <span class="mini-pill mini-pill--ghost">Clear</span>
-                    </div>
-                  </div>
-
-                  <div class="sale-table">
-                    <div class="sale-table__header">
-                      <div>Item</div>
-                      <div class="sale-center">Qty</div>
-                      <div>Price</div>
-                      <div>Total</div>
-                      <div>Adjust</div>
-                    </div>
-
-                    <div class="sale-table__row">
-                      <div class="sale-item">
-                        <div class="sale-item__name">Water 1L</div>
-                        <div class="sale-item__code">300000000000001</div>
-                      </div>
-                      <div class="sale-center">
-                        <div class="qty-stepper" aria-hidden="true">
-                          <div class="qty-btn">-</div>
-                          <div class="qty-value">1</div>
-                          <div class="qty-btn">+</div>
-                        </div>
-                      </div>
-                      <div class="money">USD 1.20</div>
-                      <div class="money">USD 1.20</div>
-                      <div class="adjust-btn">Remove</div>
-                    </div>
-
-                    <div class="sale-table__row">
-                      <div class="sale-item">
-                        <div class="sale-item__name">Sugar 1 kg</div>
-                        <div class="sale-item__code">200000000000004</div>
-                      </div>
-                      <div class="sale-center">
-                        <div class="qty-stepper" aria-hidden="true">
-                          <div class="qty-btn">-</div>
-                          <div class="qty-value">1</div>
-                          <div class="qty-btn">+</div>
-                        </div>
-                      </div>
-                      <div class="money">USD 5.00</div>
-                      <div class="money">USD 5.00</div>
-                      <div class="adjust-btn">Remove</div>
-                    </div>
-
-                    <div class="sale-table__row">
-                      <div class="sale-item">
-                        <div class="sale-item__name">Milk 1L</div>
-                        <div class="sale-item__code">1234</div>
-                      </div>
-                      <div class="sale-center">
-                        <div class="qty-stepper" aria-hidden="true">
-                          <div class="qty-btn">-</div>
-                          <div class="qty-value">1</div>
-                          <div class="qty-btn">+</div>
-                        </div>
-                      </div>
-                      <div class="money">USD 15.00</div>
-                      <div class="money">USD 15.00</div>
-                      <div class="adjust-btn">Remove</div>
-                    </div>
-
-                    <div class="sale-table__row">
-                      <div class="sale-item">
-                        <div class="sale-item__name">Coffee 125g</div>
-                        <div class="sale-item__code">200000000000012</div>
-                      </div>
-                      <div class="sale-center">
-                        <div class="qty-stepper" aria-hidden="true">
-                          <div class="qty-btn">-</div>
-                          <div class="qty-value">2</div>
-                          <div class="qty-btn">+</div>
-                        </div>
-                      </div>
-                      <div class="money">USD 12.00</div>
-                      <div class="money">USD 24.00</div>
-                      <div class="adjust-btn">Remove</div>
-                    </div>
-                  </div>
-
-                  <div class="summary-bar">
-                    <div class="summary-card">
-                      <div class="summary-label">Subtotal</div>
-                      <div class="summary-value">USD 45.20</div>
-                    </div>
-                    <div class="summary-card">
-                      <div class="summary-label">Tax</div>
-                      <div class="summary-value">USD 0.00</div>
-                    </div>
-                    <div class="summary-card summary-card--total">
-                      <div class="summary-label">Total</div>
-                      <div class="summary-value">USD 45.20</div>
-                    </div>
-                  </div>
-
-                  <div class="payment-bar">
-                    <div class="payment-card">
-                      <div class="payment-row">
-                        <div class="payment-label">Cash</div>
-                        <div class="payment-actions">
-                          <div class="change-pill">
-                            <span>Change:</span>
-                            <strong>USD 4.80</strong>
-                          </div>
-                          <div class="complete-btn">Complete Sale</div>
-                        </div>
-                      </div>
-                      <div class="payment-row">
-                        <div class="cash-input">
-                          <span>50</span>
-                          <span class="cash-input__clear" aria-hidden="true">×</span>
-                        </div>
-                        <div class="quick-buttons">
-                          <div class="quick-button">Exact</div>
-                          <div class="quick-button">USD 5.00</div>
-                          <div class="quick-button">USD 10.00</div>
-                          <div class="quick-button">USD 20.00</div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <aside class="search-panel hero-panel">
-                  <div class="search-panel__head">
-                    <div class="search-panel__title">Find Product</div>
-                    <p class="search-panel__text">Search by product name or barcode, then add the selected item to the sale.</p>
-                    <div class="search-input">
-                      <span class="search-input__icon" aria-hidden="true"></span>
-                      <span class="search-input__field">Search products</span>
-                    </div>
-                  </div>
-                  <div class="search-results">
-                    <div class="search-meta">4 PRODUCTS</div>
-
-                    <div class="product-card">
-                      <div class="product-card__info">
-                        <div class="product-card__name">Coffee 125g</div>
-                        <div class="product-card__price">12</div>
-                      </div>
-                      <div class="product-card__arrow" aria-hidden="true">→</div>
-                    </div>
-
-                    <div class="product-card">
-                      <div class="product-card__info">
-                        <div class="product-card__name">Milk 1L</div>
-                        <div class="product-card__price">15</div>
-                      </div>
-                      <div class="product-card__arrow" aria-hidden="true">→</div>
-                    </div>
-
-                    <div class="product-card">
-                      <div class="product-card__info">
-                        <div class="product-card__name">Sugar 1 kg</div>
-                        <div class="product-card__price">5</div>
-                      </div>
-                      <div class="product-card__arrow" aria-hidden="true">→</div>
-                    </div>
-
-                    <div class="product-card product-card--active">
-                      <div class="product-card__info">
-                        <div class="product-card__name">Water 1L</div>
-                        <div class="product-card__price">1.2</div>
-                      </div>
-                      <div class="product-card__arrow" aria-hidden="true">→</div>
-                    </div>
-                  </div>
-                </aside>
-              </div>
-            </div>
-          </div>
-        </details>
       </article>
-      <article class="wrap block story" id="zain">
+      <article class="wrap block story showcase" id="zain">
+        <header class="project-title">
+          <div class="meta">ATMATA · Telegram · Live</div>
+          <h2>Zain Checker</h2>
+        </header>
         <div>
-          <img src="zain.svg" alt="Illustration of Zain Checker checking the payment status of debts in Telegram">
+          <figure class="debt-example">
+            <div class="file-row"><span aria-hidden="true">X</span> Debt list.xlsx</div>
+            <figcaption id="report-title">Repayment report</figcaption>
+            <p id="report-note">Illustrative example with fictional amounts in SAR.</p>
+            <table aria-labelledby="report-title" aria-describedby="report-note">
+              <thead>
+                <tr><th scope="col">Status</th><th scope="col">Recorded debt</th><th scope="col">Still due</th><th scope="col">Paid</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Partial</th><td>300</td><td>200</td><td>100</td></tr>
+                <tr><th scope="row">Paid in full</th><td>400</td><td>0</td><td>400</td></tr>
+                <tr><th scope="row">Unchanged</th><td>250</td><td>250</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </figure>
           <div class="actions">
             <a class="btn primary" href="https://t.me/ZainCheckerbot">Open the bot ↗</a>
+            <a class="btn" href="https://t.me/zainchecker/11">Watch the walkthrough ↗</a>
             <a class="btn" href="https://t.me/zainchecker">Support channel ↗</a>
           </div>
         </div>
         <div>
-          <div class="meta">ATMATA · Telegram · Live</div>
-          <h2>Zain Checker</h2>
-          <p>Before following up with a customer, a debt collector needs to know whether the debt is still outstanding. I built Zain Checker so collection teams can check a batch of debts through Telegram and see which have been paid and which still need follow-up. The bot only checks debt status. It does not take payments.</p>
+          <p>A customer may have paid part of a debt since the collection team exported its list. I built Zain Checker so collectors can see how much is still due before they call.</p>
+          <p>Collectors send an Excel file through Telegram. The bot compares each recorded debt with the amount still owed to Zain and returns a report showing partial payments, full payments and unchanged debts.</p>
+          <p>Collectors use the report to decide who still needs a follow-up call. The bot does not collect payments.</p>
           <h3>In use since October 20, 2026</h3>
-          <p>Multiple debt collection companies have adopted Zain Checker. By my count, more than 100 people have used the bot. The separate support channel has over 150 members.</p>
+          <p>Collectors at several companies use Zain Checker. By my count, more than 100 people have used the bot. The separate support channel has over 150 members.</p>
           <p>In some workflows, I’ve seen routine verification fall from hours to under 20 minutes. That figure reflects my operational observations. Timing depends on the task.</p>
         </div>
       </article>
