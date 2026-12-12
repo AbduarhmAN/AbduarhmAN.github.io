@@ -15,7 +15,7 @@ export const projects = [
   },
   {
     id: 'zain', name: 'Zain Checker', label: 'Collections automation', status: 'Live',
-    summary: 'A Telegram tool for collections teams to verify payments and reconcile accounts in batches.',
+    summary: 'A Telegram bot that helps debt collection companies check which customer debts have been paid and which are still outstanding.',
   },
   {
     id: 'support', name: 'AI Customer Service Automation', label: 'AI integration', status: 'In testing',
@@ -25,7 +25,7 @@ export const projects = [
 
 export const services = [
   ['Custom software development', 'From a first product to a new module, I design and build desktop, web and mobile applications, including the database, interfaces and release process.'],
-  ['Business process automation', 'I map the steps your team repeats, then connect your tools through n8n, webhooks and APIs. Examples include checking a batch of accounts and preparing an operations report.'],
+  ['Business process automation', 'I map the steps your team repeats, then connect your tools through n8n, webhooks and APIs. Examples include checking the payment status of a batch of debts and preparing an operations report.'],
   ['AI integration', 'I connect language models to business systems. A model can classify a request and return structured data, while defined rules control what happens next.'],
   ['Retail management systems', 'I help independent retailers bring checkout, stock records, staff access and reporting together, including stores that need to keep working offline.'],
 ]

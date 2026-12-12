@@ -12,11 +12,11 @@
     <text x="298" y="118" text-anchor="middle" font-size="23" font-weight="bold">Zain Checker</text>
     <text x="298" y="141" text-anchor="middle" fill="#28776b" font-size="16">bot</text>
     <rect x="206" y="164" width="247" height="53" fill="#b3e8d9" rx="16"/>
-    <text x="228" y="197" font-size="18">Check account balances</text>
+    <text x="228" y="197" font-size="18">Check debt status</text>
     <rect x="148" y="231" width="256" height="95" fill="white" rx="16"/>
     <circle cx="177" cy="261" r="13" fill="#159a80"/><path d="m170 260 5 6 9-10" stroke="white" stroke-width="3" fill="none"/>
     <text x="199" y="268" font-size="19" font-weight="bold">Check complete</text>
-    <text x="166" y="301" fill="#4c6572" font-size="17">Report ready to review</text>
+    <text x="166" y="301" fill="#4c6572" font-size="17">Paid and outstanding</text>
   </g>
   <g filter="url(#shade)"><circle cx="117" cy="146" r="59" fill="#2ca8e6"/><path d="m77 143 75-30-14 67-26-20-13 11 3-19 38-29-46 26Z" fill="white" stroke="white" stroke-linejoin="round" stroke-width="3"/></g>
 </svg>
