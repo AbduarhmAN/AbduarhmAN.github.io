@@ -1,31 +1,64 @@
 export const profile = {
   name: 'Abdelrahman Maghrbi Mohamed',
-  headline: 'Software Engineer & Tech Entrepreneur | Building AI, Software and Automation Solutions for Businesses',
-  location: 'Giza, Egypt',
   email: 'abdu.maghrbi@gmail.com',
   github: 'https://github.com/AbduarhmAN',
   linkedin: 'https://www.linkedin.com/in/abdelrahman-maghrbi/',
-  ventures: ['ATMATA', 'Nexill'],
 }
 
 export const projects = [
   {
-    id: 'nexill', screenshot: 'nexill-checkout.svg', name: 'Nexill Retail Store POS', label: 'Retail software', status: 'Live',
-    summary: 'An offline Windows point-of-sale app for retailers, with 550+ installations across 114 countries and territories.',
+    id: 'nexill',
+    name: 'Nexill Retail Store POS',
+    category: 'Retail software',
+    image: 'nexill-checkout.svg',
+    icon: 'globe',
+    summary: 'Cashiers can scan items, complete sales and print receipts even when the internet goes down.',
+    result: '550+ installations across 114 countries and territories',
   },
   {
-    id: 'zain', name: 'Zain Checker', label: 'Collections automation', status: 'Live',
-    summary: 'A Telegram bot with 150+ active users that helps debt collectors spot partial and full repayments before follow-up calls.',
+    id: 'zain',
+    name: 'Zain Checker',
+    category: 'Workflow automation',
+    image: 'zain.svg',
+    icon: 'clock',
+    summary: 'Over 150 active users check full and partial repayments in Telegram before calling customers.',
+    result: 'From hours to under 20 minutes for some repayment checks',
   },
   {
-    id: 'support', name: 'AI Customer Service Automation', label: 'AI integration', status: 'In testing',
-    summary: 'A customer service system that routes requests to defined workflows using language models and n8n.',
+    id: 'support',
+    name: 'AI Social Media Management',
+    category: 'Customer service',
+    status: 'Live at ATMATA',
+    image: 'support.svg?v=2',
+    icon: 'workflow',
+    summary: 'I built an AI system that answers private messages and public comments across WhatsApp, Messenger, Instagram, Facebook and TikTok.',
+    result: 'In use on ATMATA’s own page. No public release yet.',
   },
 ]
 
 export const services = [
-  ['Custom software development', 'From a first product to a new module, I design and build desktop, web and mobile applications, including the database, interfaces and release process.'],
-  ['Business process automation', 'I map the steps your team repeats, then connect your tools through n8n, webhooks and APIs. Examples include checking the payment status of a batch of debts and preparing an operations report.'],
-  ['AI integration', 'I connect language models to business systems. A model can classify a request and return structured data, while defined rules control what happens next.'],
-  ['Retail management systems', 'I help independent retailers bring checkout, stock records, staff access and reporting together, including stores that need to keep working offline.'],
+  {
+    title: 'Custom software development',
+    description: 'I work with your team to map the job, design the screens and build a desktop, web or mobile app. I handle the database, integrations and release.',
+    project: 'nexill',
+    link: 'See the checkout design',
+  },
+  {
+    title: 'Business process automation',
+    description: 'I connect spreadsheets, APIs and the tools your team already uses. For example, a collector can upload a debt list and get a repayment report without checking each entry by hand.',
+    project: 'zain',
+    link: 'See how Zain Checker works',
+  },
+  {
+    title: 'AI for social media and customer service',
+    description: 'I build systems that answer customers where they get in touch, from a WhatsApp message to a comment on a Facebook post. I use one on ATMATA’s own page.',
+    project: 'support',
+    link: 'See example conversations',
+  },
+  {
+    title: 'Retail management systems',
+    description: 'I build checkout, inventory and reporting tools for retailers. Staff can keep selling offline while managers track sales and spot low stock.',
+    project: 'nexill',
+    link: 'Explore Nexill POS',
+  },
 ]

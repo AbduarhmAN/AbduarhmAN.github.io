@@ -1,27 +1,8 @@
 window.themeToggleSVGString = `
-<svg class="theme-toggle" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-  <!-- Stars (Night) -->
-  <g class="stars">
-    <circle cx="30" cy="25" r="1.5" />
-    <circle cx="70" cy="20" r="1" />
-    <circle cx="80" cy="50" r="1.5" />
-    <circle cx="20" cy="60" r="1.2" />
-    <circle cx="50" cy="15" r="2" opacity="0.8" />
-  </g>
-
-  <!-- Sun (Day) - Elegant sun with a soft glow -->
+<svg class="theme-toggle" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="moon" d="M21 13A9 9 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/>
   <g class="sun">
-    <circle cx="50" cy="52" r="24" fill="#FFD700" opacity="0.15" />
-    <circle cx="50" cy="52" r="14" fill="#FFD700" />
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5m0-15.6-1.5 1.5M5.7 18.3l-1.5 1.5"/>
   </g>
-
-  <!-- Mountains - Stay hidden at night, share colors naturally -->
-  <g class="mountains">
-    <polygon points="30,100 75,55 120,100" fill="#cbd5e1" opacity="0.7" />
-    <polygon points="-20,100 35,65 90,100" fill="#94a3b8" />
-  </g>
-
-  <!-- Crescent Moon (Night) - Premium soft silver/moonstone instead of harsh white -->
-  <path class="moon" fill="#e2e8f0" d="M48 26 A 18 18 0 1 0 70 48 A 22 22 0 1 1 48 26 Z" />
-</svg>
-`;
+</svg>`

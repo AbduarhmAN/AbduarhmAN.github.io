@@ -1,22 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 385" font-family="Arial,sans-serif" fill="#212532">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 385" font-family="Arial,sans-serif">
+  <title>Sample conversation with ATMATA</title>
   <defs>
-    <linearGradient id="field" x2="1" y2="1"><stop stop-color="#e3dcff"/><stop offset="1" stop-color="#ad97ea"/></linearGradient>
-    <filter id="shade" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dy="15" dx="0" stdDeviation="16" flood-color="#10244f" flood-opacity=".16"/></filter>
+    <symbol id="whatsapp" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="17" fill="#13be62"/>
+      <path d="M32 11a20.5 20.5 0 1 1-10 38.4L10 53l3.4-11.7A20.5 20.5 0 0 1 32 11Z" fill="none" stroke="white" stroke-width="3.8" stroke-linejoin="round"/>
+      <path d="M22 21q-5 5 1.5 14 7 9 16 8 5-1 5-6l-6-3q-1.5-.6-2.5 1l-2 2q-6-2-8-8l2.5-3-2.5-6q-2-1-4 1Z" fill="white"/>
+    </symbol>
+    <symbol id="instagram" viewBox="0 0 64 64">
+      <radialGradient id="insta-color" cx="16%" cy="106%" r="117%">
+        <stop stop-color="#ffde65"/><stop offset=".27" stop-color="#ff8d24"/><stop offset=".56" stop-color="#fa2554"/><stop offset=".8" stop-color="#c419af"/><stop offset="1" stop-color="#7447e4"/>
+      </radialGradient>
+      <rect width="64" height="64" rx="17" fill="url(#insta-color)"/>
+      <g fill="none" stroke="white" stroke-width="4">
+        <rect x="12" y="12" width="40" height="40" rx="12"/>
+        <circle cx="32" cy="32" r="10"/>
+      </g>
+      <circle cx="45" cy="19.5" r="2.9" fill="white"/>
+    </symbol>
+    <symbol id="facebook" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="17" fill="#1467ed"/>
+      <path d="M36 64V39h8.6L46 29H36v-6q0-5 5-5h5V9q-3-.6-8-.6c-8.8 0-13.5 5.5-13.5 14V29H17v10h7.5v25Z" fill="white"/>
+    </symbol>
+    <symbol id="messenger" viewBox="0 0 64 64">
+      <linearGradient id="chat-color" x1=".25" y1="1" x2=".75" y2="0">
+        <stop stop-color="#048dff"/><stop offset=".45" stop-color="#5750ff"/><stop offset=".76" stop-color="#b527f7"/><stop offset="1" stop-color="#ff5382"/>
+      </linearGradient>
+      <rect width="64" height="64" rx="17" fill="white"/>
+      <path fill="url(#chat-color)" d="M32 7C17 7 6.5 17.8 6.5 31.6c0 7.7 3.2 14.2 9 18.7V57q.3 2.3 2.7 1.4l7.4-4Q29 55.2 32 55.2c15 0 25.5-10.6 25.5-23.9C57.5 17.8 47 7 32 7Z"/>
+      <path d="m15 39 11-14.8q2-2.6 4.9-.5l6.8 5.1 10-6.9q1.6-.9.9 1L38 38q-2 2.6-4.9.6l-7-5.3-10 6.8q-1.9 1-1.1-1.1Z" fill="white"/>
+    </symbol>
+    <symbol id="tiktok" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="17" fill="#11101a"/>
+      <path id="note" d="M35 10h7c.7 6.4 4.3 10.2 11 11v8a21 21 0 0 1-11-3.6v15.1a14 14 0 1 1-16-13.9v8a6.2 6.2 0 1 0 9 5.7Z" transform="translate(-2 -2)" fill="#21f0eb"/>
+      <path d="M35 10h7c.7 6.4 4.3 10.2 11 11v8a21 21 0 0 1-11-3.6v15.1a14 14 0 1 1-16-13.9v8a6.2 6.2 0 1 0 9 5.7Z" transform="translate(2 2)" fill="#fd265f"/>
+      <path d="M35 10h7c.7 6.4 4.3 10.2 11 11v8a21 21 0 0 1-11-3.6v15.1a14 14 0 1 1-16-13.9v8a6.2 6.2 0 1 0 9 5.7Z" fill="white"/>
+    </symbol>
+    <linearGradient id="field" x2="1" y2="1">
+      <stop stop-color="#e9e2ff"/><stop offset="1" stop-color="#b8a1ef"/>
+    </linearGradient>
   </defs>
+
+  <!-- Static preview for image viewers and visitors without JavaScript. -->
   <rect width="600" height="385" fill="url(#field)"/>
-  <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#7762bf" opacity=".45"/></pattern></defs>
-  <rect width="600" height="385" fill="url(#dots)"/>
-  <path d="M-10 114H140C212 114 155 194 238 194H371C432 194 388 100 466 100H610M370 194C428 194 391 290 470 290H610" stroke="#7060ab" stroke-width="4" fill="none"/>
-  <g fill="white" filter="url(#shade)">
-    <rect x="45" y="62" width="105" height="105" rx="26"/>
-    <rect x="446" y="51" width="99" height="99" rx="24"/>
-    <rect x="446" y="240" width="99" height="99" rx="24"/>
-    <rect x="219" y="112" width="162" height="162" rx="39" fill="#342c51"/>
+  <g transform="translate(0 32)">
+    <use href="#whatsapp" x="84" width="64" height="64"/>
+    <use href="#instagram" x="176" width="64" height="64"/>
+    <use href="#facebook" x="268" width="64" height="64"/>
+    <use href="#messenger" x="360" width="64" height="64"/>
+    <use href="#tiktok" x="452" width="64" height="64"/>
   </g>
-  <g stroke="#6552af" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M76 91h43q6 0 6 6v28q0 6-6 6H98l-15 13v-13h-7q-6 0-6-6V97q0-6 6-6Z"/>
-    <path d="M84 106h27m-27 12h13M474 100l15 15 27-30"/>
-    <ellipse cx="496" cy="274" rx="22" ry="9"/><path d="M474 274v31a22 9 0 0 0 44 0v-31m0 15a22 9 0 0 1-44 0"/>
+  <rect x="37" y="128" width="349" height="90" rx="23" fill="#fdfcff"/>
+  <rect x="136" y="239" width="427" height="98" rx="23" fill="#35265f"/>
+  <g font-size="18" font-weight="700">
+    <text x="60" y="162" fill="#594480">Facebook comment</text>
+    <text x="160" y="277" fill="#ffce53">ATMATA</text>
   </g>
-  <path d="M294 142Q298 190 343 195Q298 201 294 245Q287 201 245 195Q287 190 294 142M339 136Q340 156 359 158Q340 160 339 180Q336 160 318 158Q336 156 339 136" fill="#ede7ff"/>
+  <g font-size="23">
+    <text x="60" y="194" fill="#291c47">Does Nexill work offline?</text>
+    <text x="160" y="310" fill="white">Yes, even checkout works offline.</text>
+  </g>
 </svg>

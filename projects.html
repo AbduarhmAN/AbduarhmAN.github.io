@@ -4,26 +4,28 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Software and automation projects | Abdelrahman Maghrbi Mohamed</title>
-    <meta name="description" content="Explore Nexill Retail Store POS, Zain Checker for debt collection teams and AI customer service workflows in development at ATMATA.">
+    <meta name="description" content="Explore Nexill POS, Zain Checker and the AI system I use at ATMATA to manage social media conversations and customer service.">
     <link rel="canonical" href="https://abduarhman.github.io/projects.html">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Software and automation projects | Abdelrahman Maghrbi Mohamed">
-    <meta property="og:description" content="Explore Nexill Retail Store POS, Zain Checker for debt collection teams and AI customer service workflows in development at ATMATA.">
+    <meta property="og:description" content="Explore Nexill POS, Zain Checker and the AI system I use at ATMATA to manage social media conversations and customer service.">
     <meta property="og:url" content="https://abduarhman.github.io/projects.html">
     <meta property="og:image" content="https://abduarhman.github.io/hero-portrait.webp">
     <meta property="og:image:alt" content="Abdelrahman Maghrbi Mohamed">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Software and automation projects | Abdelrahman Maghrbi Mohamed">
-    <meta name="twitter:description" content="Explore Nexill Retail Store POS, Zain Checker for debt collection teams and AI customer service workflows in development at ATMATA.">
+    <meta name="twitter:description" content="Explore Nexill POS, Zain Checker and the AI system I use at ATMATA to manage social media conversations and customer service.">
     <meta name="twitter:image" content="https://abduarhman.github.io/hero-portrait.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="theme.css">
-    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="theme.css?v=2">
+    <link rel="stylesheet" href="portfolio.css?v=2">
     <link rel="stylesheet" href="checkout.css">
-    <script src="themeSVG.js"></script>
-    <script src="site.js"></script>
+    <link rel="stylesheet" href="replies.css">
+    <script src="replies.js" defer></script>
+    <script src="themeSVG.js?v=2"></script>
+    <script src="site.js?v=2"></script>
 
   </head>
   <body>
@@ -37,15 +39,17 @@
           </svg>
           <span>Abdelrahman Maghrbi</span>
         </a>
-        <nav aria-label="Main">
+        <nav aria-label="Main" id="main-nav">
           <a href="index.html">Home</a>
           <a href="projects.html" aria-current="page">Projects</a>
+          <a href="index.html#pillars">Services</a>
           <a href="about.html">About</a>
           <a href="resume.html">Resume</a>
         </nav>
         <div class="tools">
           <button id="themeToggle" class="theme-switch" aria-label="Toggle theme"></button>
           <a class="btn" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
+          <button class="menu-toggle" aria-label="Navigation menu" aria-controls="main-nav" aria-expanded="false"></button>
         </div>
       </div>
     </header>
@@ -53,11 +57,11 @@
       <section class="wrap page">
         <p class="eyebrow">Projects</p>
         <h1>Selected work</h1>
-        <p>Three problems I’ve worked on, from keeping a shop running offline to helping a collections team spot partial and full repayments.</p>
+        <p>I build tools that keep shops selling offline, help collectors check repayments and answer customers across social media.</p>
         <div class="actions">
           <a class="btn" href="#nexill">Nexill POS</a>
           <a class="btn" href="#zain">Zain Checker</a>
-          <a class="btn" href="#support">AI customer service</a>
+          <a class="btn" href="#support">Social media &amp; customer service</a>
         </div>
       </section>
       <article class="wrap block" id="nexill">
@@ -148,23 +152,37 @@
           <p>In some workflows, checks that once took hours now take <strong>under 20 minutes</strong>.</p>
         </div>
       </article>
-      <article class="wrap block story" id="support">
-        <div><img src="support.svg" alt="Illustration of a customer message routed to defined tools"></div>
+      <article class="wrap block story showcase" id="support" aria-labelledby="social-title">
+        <header class="project-title">
+          <div class="meta"><span class="live-dot"></span>Live at ATMATA · Internal use</div>
+          <h2 id="social-title">AI for social media management &amp; customer service</h2>
+        </header>
         <div>
-          <div class="meta">ATMATA · In development and testing</div>
-          <h2>AI Customer Service Automation</h2>
-          <p>A support message might ask about a product or request a change to an order. I’m testing how to interpret that request before any action reaches a business system.</p>
-          <h3>What’s running</h3>
-          <p>I self-host n8n in Docker on a cloud VPS. In selected test workflows, a language model returns structured JSON. Routing rules decide which tool or backend API can act on it.</p>
-          <h3>What’s still in development</h3>
-          <p>I’m designing the multi-agent architecture and developing workflows for replies, comments, image and voice messages, and order management. The full service has yet to launch commercially.</p>
-          <div class="actions"><a class="btn" href="#contact">Discuss an integration</a></div>
+          <figure class="reply-figure">
+            <atmata-replies role="group" aria-label="Sample customer conversations">
+              <img src="support.svg?v=2" width="600" height="385" alt="Example of ATMATA replying to a customer question on social media">
+            </atmata-replies>
+            <figcaption>Illustrative conversations. No customer data is shown.</figcaption>
+          </figure>
+        </div>
+        <div>
+          <p>A customer might ask a question under a post or send it privately. I built a system that understands the question and replies in the same conversation.</p>
+          <ul class="channels">
+            <li><strong>Direct messages</strong> WhatsApp, Messenger, Instagram and TikTok</li>
+            <li><strong>Public comments</strong> Facebook and TikTok posts</li>
+          </ul>
+          <p>I use it on <a href="https://www.facebook.com/profile.php?id=61595285064032">ATMATA’s Facebook page</a> while I continue development. <strong>It isn’t available to the public yet.</strong></p>
+          <details class="implementation">
+            <summary>How it works</summary>
+            <p>When a customer asks a question, the system looks up relevant details in the company’s knowledge base. I use retrieval-augmented generation (RAG) to turn those details into a clear, professional reply in the company’s voice.</p>
+          </details>
+          <div class="actions"><a class="btn primary" href="#contact">Discuss a workflow <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a></div>
         </div>
       </article>
       <section class="wrap block split" id="other">
         <h2>Other work</h2>
         <div>
-          <article class="record"><h3>Engineering portfolio</h3><p>I built this <a href="https://github.com/AbduarhmAN/AbduarhmAN.github.io">multi-page portfolio</a> with React, Vite, HTML and CSS, including responsive layouts and a shared theme preference.</p></article>
+          <article class="record"><h3>Personal portfolio</h3><p>I designed and built this <a href="https://github.com/AbduarhmAN/AbduarhmAN.github.io">multi-page portfolio</a> so visitors can explore my work, see how each product solves a problem and get in touch. The layout adapts to phones and desktops and remembers your preferred theme.</p></article>
           <article class="record"><h3>Product documentation</h3><p>I write module specifications, architecture notes and user guides for Nexill, from installation through daily checkout.</p></article>
         </div>
       </section>
@@ -172,14 +190,14 @@
     <footer id="contact">
       <div class="wrap block split">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Let’s talk.</h2>
+          <h2>Let’s talk<span>.</span></h2>
+          <p>Have a project in mind? Tell me what you’re building or which task you want to automate.</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="icons.svg#pin"></use></svg>Giza, Egypt · Arabic and English</p>
         </div>
-        <div>
-          <p>Planning a product, automating a workflow or looking for an engineering partner? Tell me what your team needs to do and where you’re getting stuck.</p>
+        <div class="contact-links">
           <a class="email" href="mailto:abdu.maghrbi@gmail.com">abdu.maghrbi@gmail.com</a>
           <div class="actions">
-            <a class="btn primary" href="mailto:abdu.maghrbi@gmail.com">Email me <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
+            <a class="btn primary" href="mailto:abdu.maghrbi@gmail.com?subject=Project%20inquiry">Email me <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
             <button class="btn" data-copy hidden aria-live="polite">Copy email</button>
           </div>
         </div>
@@ -189,6 +207,7 @@
         <div class="actions">
           <a href="https://github.com/AbduarhmAN">GitHub</a>
           <a href="https://www.linkedin.com/in/abdelrahman-maghrbi/">LinkedIn</a>
+          <a href="resume.html">Resume</a>
           <a href="#main">Back to top ↑</a>
         </div>
       </div>

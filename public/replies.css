@@ -1,0 +1,169 @@
+/* The same small scene is used in the project grid and the full case study. */
+atmata-replies {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 600 / 385;
+  container-type: inline-size;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: inherit;
+  color: oklch(27% .07 297);
+  background:
+    radial-gradient(ellipse at 22% 10%, oklch(95% .035 311), transparent 67%),
+    linear-gradient(140deg, oklch(87% .076 287), oklch(75% .125 296));
+}
+atmata-replies > img { width: 100%; height: auto; }
+.reply-stage {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, oklch(41% .1 300 / 21%) .19cqw, transparent .25cqw) 0 0 / 3.4cqw 3.4cqw;
+  font-size: 3.9cqw;
+  font-weight: 500;
+  line-height: 1.27;
+  letter-spacing: -.024em;
+}
+.reply-stage::before, .reply-stage::after {
+  position: absolute;
+  content: '';
+  pointer-events: none;
+  border: 1px solid oklch(99% .008 290 / .55);
+  border-radius: 50%;
+  width: 142%;
+  height: 68%;
+  transform: rotate(-23deg);
+  left: -21%;
+  top: 15%;
+}
+.reply-stage::after { top: 18%; opacity: .62; }
+.reply-channels {
+  position: absolute;
+  inset: 5cqw 14% auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1;
+}
+.reply-channel {
+  display: block;
+  position: relative;
+  width: 10.6cqw;
+  aspect-ratio: 1;
+  border-radius: 28%;
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform .5s var(--ease), box-shadow .38s;
+  box-shadow: 0 1.1cqw 1.7cqw oklch(32% .12 291 / .17);
+}
+.reply-channel:nth-child(1) { --tilt: -9deg; }
+.reply-channel:nth-child(2) { --tilt: -4deg; }
+.reply-channel:nth-child(4) { --tilt: 4deg; }
+.reply-channel:nth-child(5) { --tilt: 9deg; }
+.reply-channel svg { width: 100%; height: 100%; }
+.reply-channel.chosen {
+  transform: translateY(-.6cqw) scale(1.16);
+  box-shadow: 0 0 0 .65cqw oklch(99% .004 280), 0 1.7cqw 2.4cqw oklch(32% .14 291 / .26);
+}
+.reply-channel.chosen::after {
+  content: '';
+  position: absolute;
+  inset: calc(100% + 1.5cqw) 43% auto;
+  aspect-ratio: 1;
+  background: oklch(35% .1 295);
+  border-radius: 50%;
+}
+.reply-channel:is(button:hover,button:focus-visible):not(.chosen) { transform: translateY(-.5cqw) scale(1.08); }
+.reply-stage button:focus-visible { outline: 3px solid oklch(29% .106 296); outline-offset: 4px; }
+.reply-chat {
+  position: absolute;
+  inset: 20.5cqw 6% 0;
+  z-index: 1;
+}
+.reply-chat > div {
+  position: absolute;
+  width: max-content;
+  max-width: 78cqw;
+  padding: 2.45cqw 3.9cqw 2.7cqw;
+  border-radius: 4.3cqw;
+  text-wrap: balance;
+  box-shadow: 0 1.3cqw 3cqw oklch(33% .1 297 / .12);
+}
+.reply-chat .incoming {
+  border-bottom-left-radius: .9cqw;
+  background: oklch(99% .006 295);
+  transform-origin: bottom left;
+}
+.reply-chat :is(.outgoing,.typing) {
+  top: 17.8cqw;
+  right: 0;
+  max-width: 71cqw;
+  border-bottom-right-radius: .9cqw;
+  color: var(--paper);
+  background: oklch(32% .093 297);
+  transform-origin: bottom right;
+}
+.reply-chat .sender {
+  display: flex;
+  align-items: center;
+  gap: .9cqw;
+  font-size: 3cqw;
+  font-weight: 650;
+  letter-spacing: -.005em;
+  margin-bottom: .8cqw;
+  line-height: 1.15;
+  color: oklch(44% .13 298);
+}
+.outgoing .sender { color: oklch(88% .145 85); letter-spacing: .045em; }
+.sender svg { width: 3.5cqw; height: 3.5cqw; }
+.sender .sent { margin-left: auto; width: 4.2cqw; color: oklch(91% .045 290); }
+.reply-chat .typing { display: flex; gap: 1cqw; opacity: 0; }
+.typing i { width: 1.5cqw; height: 1.5cqw; background: var(--paper); border-radius: 50%; }
+.reply-control {
+  position: absolute;
+  left: 5.2cqw;
+  bottom: 4.9cqw;
+  z-index: 2;
+  width: max(36px,8.2cqw);
+  aspect-ratio: 1;
+  background: oklch(99% .005 297 / .8);
+  color: oklch(31% .09 297);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.reply-control:hover { background: var(--paper); color: var(--night); }
+.reply-control svg { width: 49%; height: 49%; }
+.reply-control.paused .pause,.reply-control:not(.paused) .play { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .presenting .reply-channel svg { animation: channel-entry .62s var(--ease) backwards; }
+  .reply-channel:nth-child(2) svg { animation-delay: .05s; }
+  .reply-channel:nth-child(3) svg { animation-delay: .1s; }
+  .reply-channel:nth-child(4) svg { animation-delay: .15s; }
+  .reply-channel:nth-child(5) svg { animation-delay: .2s; }
+  .exchanging .incoming { animation: message-in .48s .12s var(--ease) backwards; }
+  .exchanging .typing { animation: typing .66s .45s ease-in-out; }
+  .exchanging .typing i { animation: typing-dot .4s .5s ease-in-out; }
+  .exchanging .typing i:nth-child(2) { animation-delay: .58s; }
+  .exchanging .typing i:nth-child(3) { animation-delay: .66s; }
+  .exchanging .outgoing { animation: reply-in .48s 1.1s var(--ease) backwards; }
+  .exchanging .sent { animation: reply-in .38s 1.43s var(--ease) backwards; }
+}
+@keyframes channel-entry { from { transform: translateY(2cqw) rotate(-12deg) scale(.8); } }
+@keyframes message-in { from { transform: translateX(-3cqw) scale(.94); opacity: 0; } }
+@keyframes reply-in { from { transform: translateY(1.5cqw) scale(.92); opacity: 0; } }
+@keyframes typing { 0%,100% { opacity: 0; } 20%,80% { opacity: 1; } }
+@keyframes typing-dot { 50% { transform: translateY(-.68cqw); } }
+
+/* Case study */
+.reply-figure { border-radius: 22px; }
+.reply-figure figcaption { margin-top: 12px; color: var(--secondary); font-size: 14px; line-height: 1.45; }
+.live-dot { display: inline-block; width: 8px; height: 8px; margin-right: 9px; background: oklch(58% .13 162); border-radius: 50%; }
+#social-title { text-wrap: balance; }
+.channels { list-style: none; padding: 0; margin: 20px 0; }
+.channels li { margin-top: 10px; font-size: 16px; }
+.channels strong { color: var(--ink); display: block; font-weight: 600; }
+.implementation { margin-top: 12px; }
+.implementation summary { font-size: 17px; padding-block: 16px; }
+.implementation summary::after { content: '+'; font-size: 24px; font-weight: 400; }
+.implementation[open] summary::after { content: '−'; }
+.implementation p { font-size: 16px; }

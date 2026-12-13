@@ -19,11 +19,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="theme.css">
-    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="theme.css?v=2">
+    <link rel="stylesheet" href="portfolio.css?v=2">
 
-    <script src="themeSVG.js"></script>
-    <script src="site.js"></script>
+    <script src="themeSVG.js?v=2"></script>
+    <script src="site.js?v=2"></script>
 
   </head>
   <body>
@@ -37,15 +37,17 @@
           </svg>
           <span>Abdelrahman Maghrbi</span>
         </a>
-        <nav aria-label="Main">
+        <nav aria-label="Main" id="main-nav">
           <a href="index.html">Home</a>
           <a href="projects.html">Projects</a>
+          <a href="index.html#pillars">Services</a>
           <a href="about.html" aria-current="page">About</a>
           <a href="resume.html">Resume</a>
         </nav>
         <div class="tools">
           <button id="themeToggle" class="theme-switch" aria-label="Toggle theme"></button>
           <a class="btn" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
+          <button class="menu-toggle" aria-label="Navigation menu" aria-controls="main-nav" aria-expanded="false"></button>
         </div>
       </div>
     </header>
@@ -68,13 +70,14 @@
       <section class="wrap block split">
         <h2>What I’m building</h2>
         <div>
-          <article class="record">
+          <article class="record" id="atmata">
             <div class="meta">Founder &amp; CEO</div>
             <h3>ATMATA</h3>
-            <p>At ATMATA, I build business software and automate repetitive operations. <a href="projects.html#zain">Zain Checker</a> helps collectors spot full and partial repayments and see how much each customer still owes. I’m also testing <a href="projects.html#support">AI customer service workflows</a> that connect messages to business systems.</p>
+            <p>At ATMATA, I build business software and automate repetitive operations. <a href="projects.html#zain">Zain Checker</a> helps collectors spot full and partial repayments and see how much each customer still owes.</p>
+            <p>I also built an <a href="projects.html#support">AI system for social media management and customer service</a>. It replies to private messages and public comments across WhatsApp, Messenger, Instagram, Facebook and TikTok. I use it on ATMATA’s own page while I continue developing it. It isn’t publicly available yet.</p>
             <p><a href="https://www.facebook.com/profile.php?id=61595285064032">ATMATA on Facebook ↗</a></p>
           </article>
-          <article class="record">
+          <article class="record" id="nexill">
             <div class="meta">Founder &amp; Lead Software Engineer</div>
             <h3>Nexill</h3>
             <p>I first thought about an offline checkout around 2021–2022. I began implementing it in 2026 and released <a href="projects.html#nexill">Nexill Retail Store POS</a> that February. As solo founder, I handle everything from database design and licensing to distribution and product analytics.</p>
@@ -92,14 +95,14 @@
     <footer id="contact">
       <div class="wrap block split">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Let’s talk.</h2>
+          <h2>Let’s talk<span>.</span></h2>
+          <p>Have a project in mind? Tell me what you’re building or which task you want to automate.</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="icons.svg#pin"></use></svg>Giza, Egypt · Arabic and English</p>
         </div>
-        <div>
-          <p>Planning a product, automating a workflow or looking for an engineering partner? Tell me what your team needs to do and where you’re getting stuck.</p>
+        <div class="contact-links">
           <a class="email" href="mailto:abdu.maghrbi@gmail.com">abdu.maghrbi@gmail.com</a>
           <div class="actions">
-            <a class="btn primary" href="mailto:abdu.maghrbi@gmail.com">Email me <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
+            <a class="btn primary" href="mailto:abdu.maghrbi@gmail.com?subject=Project%20inquiry">Email me <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow"></use></svg></a>
             <button class="btn" data-copy hidden aria-live="polite">Copy email</button>
           </div>
         </div>
@@ -109,6 +112,7 @@
         <div class="actions">
           <a href="https://github.com/AbduarhmAN">GitHub</a>
           <a href="https://www.linkedin.com/in/abdelrahman-maghrbi/">LinkedIn</a>
+          <a href="resume.html">Resume</a>
           <a href="#main">Back to top ↑</a>
         </div>
       </div>
